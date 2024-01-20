@@ -1,9 +1,5 @@
 https://web.stanford.edu/class/sts145/Library/life.pdf
 
-[![image](https://github.com/barionleg/3d-cellular-automata/assets/102619282/b3b31f11-6204-44da-9f8e-f8a6f14ecdc5)
-](https://indianexpress.com/article/explained/game-of-life-the-enduring-legacy-of-john-conway-lost-to-coronavirus-6364498/)
-
-
 [![image](https://github.com/barionleg/3d-cellular-automata/assets/102619282/cc982b0a-dbe5-4923-a5c9-8eaf1c4de682)
 ](https://indianexpress.com/article/explained/game-of-life-the-enduring-legacy-of-john-conway-lost-to-coronavirus-6364498/)
 
