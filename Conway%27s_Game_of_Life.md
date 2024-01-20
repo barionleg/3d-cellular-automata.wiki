@@ -19,3 +19,5 @@ https://web.stanford.edu/class/sts145/Library/life.pdf
 https://scripts.iucr.org/cgi-bin/paper?S0108767304007585
 
 [![game of life](https://github.com/barionleg/3d-cellular-automata/blob/main/renders/Gospers_glider_gun.gif)](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+
+https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
