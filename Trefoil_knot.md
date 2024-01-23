@@ -1,0 +1,3 @@
+[Treofil knot](https://en.wikipedia.org/wiki/Trefoil_knot) & [Torus](https://en.wikipedia.org/wiki/Torus)  [degenerates](https://en.wikipedia.org/wiki/Degeneracy_(mathematics)) into a double-covered [sphere](https://en.wikipedia.org/wiki/Sphere).
+
+[![Trefoil_knot](https://github.com/barionleg/cellular-automata-post/blob/master/snow/Trefoil_knot_conways_game_of_life.gif)](https://en.wikipedia.org/wiki/Torus)
