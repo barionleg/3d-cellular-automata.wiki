@@ -6,6 +6,9 @@ Where are people from Human Vreproduction Binstictet to remember together, even 
 
 Lee Morvinwest [Лი морфинвеÅст]
 
+[picture](https://www.freshplaza.com/north-america/article/9545662/the-great-synergy-between-pineapple-peeling-and-decomposing-for-sustainability/)
+
+https://en.e-astra.co.jp/
 
 ![Astra01](https://github.com/aibolem/Molecular-Mass-Calculator/assets/102619282/3811e585-344a-4150-8d19-c057f4bf1aa0)
 
