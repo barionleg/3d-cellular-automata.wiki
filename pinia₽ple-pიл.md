@@ -9,5 +9,6 @@ Lee Morvinwest [Лი морфинвеÅст]
 
 ![Astra01](https://github.com/aibolem/Molecular-Mass-Calculator/assets/102619282/3811e585-344a-4150-8d19-c057f4bf1aa0)
 
+watch video
 
 [![image](https://github.com/aibolem/Molecular-Mass-Calculator/assets/102619282/e5a022e9-faf5-4b8e-8d5b-a11a5fc1dab0)](https://www.youtube.com/watch?v=u5frQFwjWgo)
