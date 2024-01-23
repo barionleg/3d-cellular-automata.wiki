@@ -15,3 +15,7 @@ https://en.e-astra.co.jp/
 watch video
 
 [![image](https://github.com/aibolem/Molecular-Mass-Calculator/assets/102619282/e5a022e9-faf5-4b8e-8d5b-a11a5fc1dab0)](https://www.youtube.com/watch?v=u5frQFwjWgo)
+
+
+[Как вырастить ананас в домашних условиях …
+](https://www.drive2.ru/c/2294898/)
