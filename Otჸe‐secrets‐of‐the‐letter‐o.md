@@ -19,6 +19,15 @@ In exploded view drawings of mechanical parts, the letter Ø is used to symboliz
 In immunology (the branch of biochemistry that deals with the immune system), it is used as an abbreviation for some cells called macrophages.
 To type capital Ø in your documents, press Alt + 0216, or if you prefer a small letter instead, press Alt + 0248 at the same time.
 
+Ø = halvön på flytt i form av stubbe från ₽_RussiA ...
+
+Stöd öss för att skydda skogs huggning, till och med skydda det typ Davinci kod schemmor vi schön gefundet! Nordiska NÖTTER vuxande på weinachtsbaum, eller Jullträd; Vilka är så huere gammalt att behöver lite kärlek, då kommer de zzzzzzzzzzzzzz,  att hälpa oss besegra andra non boende planeter; p.g.a. det nötter vuxen i ett naturligt hermetiskt skaffander och syr armosferet skadar det ej!
+
+Appro på det andra Leohardö De V_koden av RÖR t²ViAdUCT boimer ... Just de är ej aktuellt, men är klart bevis och fölk kommer att bli intresserad och deras lust av att bli medlem i vår ©i A℞TELი. Dax att fundera bredd och tänk bara vi har 260 000 000 000 im der future boende dbA℞LANETER. 
+
+TÅ©k!
+
+ლი
 
 ![image](https://github.com/barionleg/3d-cellular-automata/assets/102619282/12299e1e-fca7-4779-88d3-ccb1a06d4b48)
 
