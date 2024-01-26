@@ -11,3 +11,7 @@
 ![image](https://github.com/barionleg/3d-cellular-automata/assets/102619282/970487e8-c1e1-4be0-9b03-aa03a2c47410)
 
 ![EKA](https://github.com/barionleg/3d-cellular-automata/assets/102619282/2107ca3e-9410-4caa-9614-6403a998c22c)
+
+![eII](https://github.com/barionleg/3d-cellular-automata/assets/102619282/761124b2-71c6-40c8-9b68-639acea210a4)
+
+
