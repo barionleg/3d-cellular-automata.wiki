@@ -1,4 +1,5 @@
-Welcome to the 3d-cellular-automata wiki!
+[Welcome to the 3d-cellular-automata wiki!
+](https://github.com/barionleg/3d-cellular-automata/wiki)
 
 3D-клеточные автоматы
 
