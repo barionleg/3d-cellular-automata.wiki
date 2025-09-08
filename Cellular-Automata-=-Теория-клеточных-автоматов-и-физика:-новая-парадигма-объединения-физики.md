@@ -1,4 +1,11 @@
+[Welcome to the dbrein wiki!](https://github.com/aibolem/dbrein/wiki)
+
+Cellular Automata = Теория клеточных автоматов и физика: новая парадигма объединения физики
+
 https://aibolem.github.io/dbrein/Acetylcholin/inderotate.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7b8b9f71-8e03-4f14-b97f-e08832d13b9c" />
+
 
 Теория клеточных автоматов и физика: новая парадигма объединения физики
 [Том Остома](https://arxiv.org/search/physics?searchtype=author&query=Ostoma,+T) , [Майк Трушик](https://arxiv.org/search/physics?searchtype=author&query=Trushyk,+M)
